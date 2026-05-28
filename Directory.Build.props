@@ -1,7 +1,0 @@
-<Project>
-  <PropertyGroup>
-    <!-- Disable SDK auto-generation of assembly attributes for all projects -->
-    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
-  </PropertyGroup>
-</Project>

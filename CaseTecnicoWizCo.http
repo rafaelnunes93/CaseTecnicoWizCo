@@ -1,6 +1,0 @@
-@CaseTecnicoWizCo_HostAddress = http://localhost:5186
-
-GET {{CaseTecnicoWizCo_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
