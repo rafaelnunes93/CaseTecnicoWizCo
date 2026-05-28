@@ -3,18 +3,18 @@
     <Project Path="CaseTecnicoWizCo.csproj" />
   </Folder>
   <Folder Name="/Application Layer/">
-    <Project Path="WizCo.Application/WizCo.Application.csproj" />
+    <Project Path="../WizCo.Application/WizCo.Application.csproj" />
   </Folder>
   <Folder Name="/Domain Layer/">
-    <Project Path="Wiz.Domain/Wiz.Domain.csproj" />
+    <Project Path="../Wiz.Domain/Wiz.Domain.csproj" />
   </Folder>
   <Folder Name="/Infra Layer/">
-    <Project Path="Wiz.Infra.CacheService/Wiz.Infra.CacheService.csproj" />
-    <Project Path="Wiz.Infra.CrossCutting.Http/Wiz.Infra.CrossCutting.Http.csproj" />
-    <Project Path="Wiz.Infra.CrossCutting.IoC/Wiz.Infra.CrossCutting.IoC.csproj" />
-    <Project Path="Wiz.Infra.Data/Wiz.Infra.Data.csproj" />
+    <Project Path="../Wiz.Infra.CacheService/Wiz.Infra.CacheService.csproj" />
+    <Project Path="../Wiz.Infra.CrossCutting.Http/Wiz.Infra.CrossCutting.Http.csproj" />
+    <Project Path="../Wiz.Infra.CrossCutting.IoC/Wiz.Infra.CrossCutting.IoC.csproj" />
+    <Project Path="../Wiz.Infra.Data/Wiz.Infra.Data.csproj" />
   </Folder>
   <Folder Name="/Test Layer/">
-    <Project Path="Tests/Tests.csproj" />
+    <Project Path="../Tests/Tests.csproj" />
   </Folder>
 </Solution>
