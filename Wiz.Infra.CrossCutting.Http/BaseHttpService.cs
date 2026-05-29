@@ -26,6 +26,7 @@ namespace Wiz.Infra.CrossCutting.Http
             return await DeserializeResponse<T>(response);
         }
 
+
         protected async Task<T> GetAsync<T>(string url) where T : new()
         {
             return await GetAsync<T>(url, null);
